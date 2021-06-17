@@ -151,10 +151,10 @@
     "vue": "2.6.10"
   },
   "scripts": {
-    "build": "run-s setup:api-repo setup:data-repo build:gatsby build:test",
-    "build-preview": "run-s setup build:gatsby build:test",
-    "build:gatsby": "GATSBY_EXPERIMENTAL_PAGE_BUILD_ON_DATA_CHANGES=true gatsby build --log-pages",
-    "build:test": "jest --verbose --config=\"{}\" -- src/__tests__/build/index.js",
+    "build": "node init && run-s setup:api-repo setup:data-repo build:gatsby build:test",
+    "build-preview": "node init && run-s setup build:gatsby build:test",
+    "build:gatsby": "node init && GATSBY_EXPERIMENTAL_PAGE_BUILD_ON_DATA_CHANGES=true gatsby build --log-pages",
+    "build:test": "node init && jest --verbose --config=\"{}\" -- src/__tests__/build/index.js",
     "clean": "run-p clean:*",
     "clean:gatsby": "gatsby clean",
     "develop": "NODE_OPTIONS=--max_old_space_size=8192 gatsby develop",

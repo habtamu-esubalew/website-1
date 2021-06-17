@@ -59,7 +59,6 @@ typings/
 .yarn-integrity
 
 # dotenv environment variables file
-.env
 
 # Gatsby
 public
@@ -83,4 +82,4 @@ junit.xml
 
 # IntelliJ
 .idea
-.vscode/
+config.bat
